@@ -1,14 +1,10 @@
-# hw01-hello
 
-პირველი საშინაო დავალება: მარტივი Node.js პროგრამა.
 
-## ვერსიები
+node -v: v26.14.0
 
-`node -v`: v26.14.0
+git --version: git version 2.56.1.windows.2
 
-`git --version`: git version 2.56.1.windows.2
 
-## ტერმინალის გამოტანა (`node hello.js`)
 
 ```
 გამარჯობა, მსოფლიო!
